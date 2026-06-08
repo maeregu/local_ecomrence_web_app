@@ -1,0 +1,7 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#F4F7F5"/>
+  <rect x="140" y="110" width="520" height="380" rx="8" fill="#FFFFFF" stroke="#D8E1DA" stroke-width="6"/>
+  <circle cx="300" cy="250" r="52" fill="#F3B23F"/>
+  <path d="M190 430L345 315L455 390L525 335L610 430H190Z" fill="#21735B"/>
+  <text x="400" y="535" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#17201B">Mekelle Market</text>
+</svg>
