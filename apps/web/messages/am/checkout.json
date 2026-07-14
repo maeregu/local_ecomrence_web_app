@@ -1,0 +1,23 @@
+{
+  "title": "ክፍያ",
+  "description": "ትዕዛዝዎን በመላኪያ እና የክፍያ ዝርዝሮች ያጠናቅቁ።",
+  "shippingAddress": "የመላኪያ አድራሻ",
+  "billingAddress": "የክፍያ አድራሻ",
+  "deliveryMethod": "የመላኪያ ዘዴ",
+  "paymentMethod": "የክፍያ ዘዴ",
+  "orderSummary": "የትዕዛዝ ማጠቃለያ",
+  "placeOrder": "ትዕዛዝ አስገባ",
+  "processing": "ትዕዛዝዎ በሂደት ላይ ነው...",
+  "cod": "በመላኪያ ላይ ክፍያ",
+  "telebirr": "Telebirr",
+  "cbeBirr": "CBE Birr",
+  "chapa": "Chapa",
+  "bankTransfer": "ባንክ ማስተላለፍ",
+  "couponCode": "የኩፖን ኮድ",
+  "applyCoupon": "ኩፖን ተግብር",
+  "deliveryNotes": "የመላኪያ ማስታወሻዎች",
+  "selectAddress": "የተቀመጠ አድራሻ ይምረጡ",
+  "addNewAddress": "አዲስ አድራሻ ጨምር",
+  "confirmOrder": "ትዕዛዝ አረጋግጥ",
+  "idempotencyNote": "ትዕዛዝዎ ከተደጋጋሚ ማስገባት የተጠበቀ ነው።"
+}

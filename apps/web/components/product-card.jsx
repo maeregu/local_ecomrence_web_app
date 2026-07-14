@@ -2,20 +2,42 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { useState } from 'react';
 import { Heart, Plus, Star } from 'lucide-react';
-import { formatEtb } from '../lib/api';
-import { useCart } from './cart-provider';
+import { formatEtb } from '../lib/format.js';
+import { useAuth } from '../context/AuthContext.jsx';
+import { useWishlistContext } from '../context/WishlistContext.jsx';
+import { useCart } from '../context/CartContext.jsx';
+import { CartQuantityControls } from './cart/CartQuantityControls.jsx';
+import { LoadingSpinner } from './ui/LoadingSpinner.jsx';
+import { useError } from './providers/ErrorProvider';
 
-export function ProductCard({ product }) {
+export function ProductCard({ product, wishlistSaved, onWishlistToggle }) {
   const cart = useCart();
-  const [saved, setSaved] = useState(false);
-  const [added, setAdded] = useState(false);
+  const { user } = useAuth();
+  const wishlist = useWishlistContext();
+  const { handleError } = useError();
+  const cartItem = cart.getItemByProductId(product.id);
+  const syncing = cart.isSyncing(product.id);
+  const saved = wishlistSaved ?? (user?.role === 'customer' ? wishlist?.isSaved(product.id) : false);
 
-  function addToCart() {
-    cart.add(product);
-    setAdded(true);
-    window.setTimeout(() => setAdded(false), 1200);
+  async function addToCart() {
+    await cart.addToCart(product, 1);
+  }
+
+  async function toggleWishlist() {
+    if (onWishlistToggle) {
+      onWishlistToggle();
+      return;
+    }
+    if (!user || user.role !== 'customer') {
+      handleError(new Error('Sign in as a customer to save products to your wishlist.'));
+      return;
+    }
+    try {
+      await wishlist.toggle(product.id);
+    } catch (error) {
+      handleError(error);
+    }
   }
 
   return (
@@ -38,14 +60,32 @@ export function ProductCard({ product }) {
           <button
             type="button"
             title={saved ? 'Remove from wishlist' : 'Add to wishlist'}
-            onClick={() => setSaved((current) => !current)}
+            aria-pressed={saved}
+            onClick={toggleWishlist}
             className={`focus-ring grid h-10 w-10 place-items-center rounded border ${saved ? 'border-clay bg-clay text-white' : 'border-ink/10'}`}
           >
             <Heart size={18} className={saved ? 'fill-white' : ''} />
           </button>
-          <button type="button" onClick={addToCart} className="focus-ring flex h-10 flex-1 items-center justify-center gap-2 rounded bg-leaf px-3 font-semibold text-white">
-            <Plus size={18} /> {added ? 'Added' : 'Add'}
-          </button>
+          {cartItem ? (
+            <CartQuantityControls
+              compact
+              quantity={cartItem.quantity}
+              stock={cartItem.stock}
+              syncing={syncing}
+              onDecrease={() => cart.updateQuantity(cartItem.id, cartItem.quantity - 1)}
+              onIncrease={() => cart.updateQuantity(cartItem.id, cartItem.quantity + 1)}
+            />
+          ) : (
+            <button
+              type="button"
+              disabled={syncing || cart.loading}
+              onClick={addToCart}
+              className="focus-ring flex h-10 flex-1 items-center justify-center gap-2 rounded bg-leaf px-3 font-semibold text-white disabled:cursor-not-allowed disabled:opacity-60"
+            >
+              {syncing ? <LoadingSpinner size={18} /> : <Plus size={18} />}
+              {syncing ? 'Adding' : 'Add'}
+            </button>
+          )}
         </div>
       </div>
     </article>

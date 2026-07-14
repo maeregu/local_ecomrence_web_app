@@ -1,0 +1,45 @@
+{
+  "overview": {
+    "title": "Account overview",
+    "description": "Your orders, wishlist, and account activity."
+  },
+  "orders": {
+    "title": "Orders",
+    "description": "Track deliveries from Mekelle vendors."
+  },
+  "addresses": {
+    "title": "Saved addresses",
+    "description": "Store delivery locations for faster checkout."
+  },
+  "profile": {
+    "title": "Profile",
+    "description": "Manage your account details and language preference."
+  },
+  "security": {
+    "title": "Security",
+    "description": "Protect your account and review recent activity."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "description": "Order updates, promotions, and security alerts."
+  },
+  "wishlist": {
+    "title": "Wishlist",
+    "description": "Organize saved products into collections with price and stock alerts."
+  },
+  "messages": {
+    "title": "Messages",
+    "description": "Conversations with vendors about your orders."
+  },
+  "recentlyViewed": {
+    "title": "Recently viewed",
+    "description": "Products you browsed recently."
+  },
+  "settings": {
+    "title": "Settings",
+    "description": "Language, notifications, and privacy preferences.",
+    "saved": "Settings saved.",
+    "languageLabel": "Preferred language",
+    "languageHelp": "Changes apply immediately across the marketplace."
+  }
+}

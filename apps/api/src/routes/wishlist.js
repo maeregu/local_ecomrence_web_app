@@ -8,13 +8,20 @@ import { asyncHandler } from '../utils/http.js';
 const router = Router();
 router.use(authenticate, authorize('customer'));
 
-router.get('/', asyncHandler(async (req, res) => {
+router.get('/', validate(z.object({
+  page: z.coerce.number().int().positive().default(1),
+  limit: z.coerce.number().int().min(1).max(50).default(12)
+}), 'query'), asyncHandler(async (req, res) => {
+  const { page, limit } = req.query;
+  const offset = (page - 1) * limit;
   const { rows } = await query(
     `SELECT wi.id, p.* FROM wishlist_items wi JOIN products p ON p.id = wi.product_id
-     WHERE wi.user_id = $1 ORDER BY wi.created_at DESC`,
-    [req.user.id]
+     WHERE wi.user_id = $1 ORDER BY wi.created_at DESC
+     LIMIT $2 OFFSET $3`,
+    [req.user.id, limit, offset]
   );
-  res.json({ data: rows });
+  const count = await query('SELECT count(*)::int AS total FROM wishlist_items WHERE user_id = $1', [req.user.id]);
+  res.json({ data: rows, meta: { page, limit, total: count.rows[0].total } });
 }));
 
 router.post('/', validate(z.object({ productId: z.string().uuid() })), asyncHandler(async (req, res) => {

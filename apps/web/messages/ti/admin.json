@@ -1,0 +1,90 @@
+{
+  "overview": {
+    "title": "ናይ ኣስተዳደር ዳሽቦርድ",
+    "description": "ናይ ገበያ ሓፈሻዊ መግለጺን ጥዕና መድረኽን።"
+  },
+  "users": {
+    "title": "ተጠቀምቲ",
+    "description": "ናይ ገበያ ሕሳባት ተጠቀምቲ ኣስተዳድር።"
+  },
+  "customers": {
+    "title": "ገዘኽቲ",
+    "description": "ገዘኽቲ ድለ፣ ታሪኽ ትእዛዛትን ወጻኢታትን ርአ።"
+  },
+  "vendors": {
+    "title": "ሻጢታት",
+    "description": "ናይ ገበያ ሻጢታት ኣረጋግጽ፣ ነጽግ፣ ኣቋርጽ፣ ከምኡውን ደጊምካ ኣንቅሕ።"
+  },
+  "products": {
+    "title": "ምቁጽጻር ፍርያት",
+    "description": "ናይ ገበያ ዝርዝራት ኣረጋግጽ፣ ሕባእ፣ ኣብ ምርጫ ኣቕርብ፣ ከምኡውን ነጽግ።"
+  },
+  "categories": {
+    "title": "ምድባት",
+    "description": "ናይ ገበያ ምድባት ፍርያት ኣስተዳድር።"
+  },
+  "orders": {
+    "title": "ትእዛዛት",
+    "description": "ኩሉ ናይ ገበያ ትእዛዛት ርአን ድለን።"
+  },
+  "payments": {
+    "title": "ክፍሊታት",
+    "description": "ኣገባባት ክፍሊት፣ ኩነታት፣ ከምኡውን ድምር ግብረ ሽያጣት።"
+  },
+  "reviews": {
+    "title": "ምቁጽጻር ግምገማታት",
+    "description": "ጐዳኢ ግምገማታትን ሪፖርታትን ቆጻጽር።"
+  },
+  "coupons": {
+    "title": "ናይ ገበያ ኩፖናት",
+    "description": "ናይ መድረኽ ኮዳት ቅናሳን ሪፖርታት ኣጠቓቕማን።"
+  },
+  "deliveryZones": {
+    "title": "ዞናታት ምድራት",
+    "description": "ናይ ሻጢታት ዞናታት ምድራት ኣብ ምሉእ ገበያ።"
+  },
+  "inventory": {
+    "title": "መኽዘን",
+    "description": "ደረጃታት መኽዘን ኣብ ምሉእ መድረኽን መጠንቀቕታ ትሑት መኽዘንን።"
+  },
+  "reports": {
+    "title": "ሪፖርታት",
+    "description": "ናይ ገበያ ሪፖርታት ፍጠርን ኣውጽእን።"
+  },
+  "analytics": {
+    "title": "ትንታነ",
+    "description": "ናይ ገበያ ቁልፊ መለክዒታትን ምዕባለን።"
+  },
+  "notifications": {
+    "title": "ምልክታታት",
+    "description": "ናብ ሻጢታት፣ ገዘኽቲ፣ ወይ ኩሉ ተጠቀምቲ ምልክታታት ስደድ።"
+  },
+  "content": {
+    "title": "ምሕደራ ትሕዝቶ",
+    "description": "ንገጻት፣ ባነራትን ትሕዝቶ ገበያን ዝኸውን ናይ CMS ነጥቢ ምስፋሕ።"
+  },
+  "support": {
+    "title": "ማእከል ድጋፍ",
+    "description": "ትኬታት ድጋፍ፣ ምድባብ፣ ከምኡውን ቀዳምነት ኣስተዳድር።"
+  },
+  "disputes": {
+    "title": "ፍታሕ ክርክራት",
+    "description": "ናይ ገዘኽቲ ክርክራት፣ ሕቶታት መመለሲ፣ ከምኡውን መርትዖ።"
+  },
+  "auditLogs": {
+    "title": "መዝገብ ቁጽጽር",
+    "description": "ዘይቕየር መዝገብ ኩሉ ናይ ኣስተዳደር ተግባራት።"
+  },
+  "health": {
+    "title": "ጥዕና መድረኽ",
+    "description": "መለክዒታት ዳታቤዝ፣ API፣ መኽዘን፣ ከምኡውን ብቕዓት።"
+  },
+  "settings": {
+    "title": "ቅንብራት መድረኽ",
+    "description": "ተጸብዖታት ኮሚሽን፣ ኩነታት ጽገና፣ ከምኡውን ብራንዲንግ።"
+  },
+  "translations": {
+    "title": "ትርጉማት",
+    "description": "ናይ ቋንቋ ሽፋን ኣእቱ፣ ኣውጽእ፣ ከምኡውን ተኸታተል።"
+  }
+}

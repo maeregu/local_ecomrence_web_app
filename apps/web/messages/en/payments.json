@@ -1,0 +1,30 @@
+{
+  "title": "Payments",
+  "methods": {
+    "cash_on_delivery": "Cash on delivery",
+    "telebirr": "Telebirr",
+    "cbe_birr": "CBE Birr",
+    "chapa": "Chapa",
+    "stripe": "Card (Stripe)",
+    "paypal": "PayPal",
+    "bank_transfer": "Bank transfer"
+  },
+  "status": {
+    "pending": "Pending",
+    "authorized": "Authorized",
+    "captured": "Paid",
+    "failed": "Failed",
+    "cancelled": "Cancelled",
+    "refunded": "Refunded",
+    "partially_refunded": "Partially refunded",
+    "expired": "Expired"
+  },
+  "refund": "Refund",
+  "capture": "Capture payment",
+  "authorize": "Authorize",
+  "transactionHistory": "Transaction history",
+  "providerReference": "Provider reference",
+  "amount": "Amount",
+  "receipt": "Payment receipt",
+  "receiptThankYou": "Thank you for your payment."
+}

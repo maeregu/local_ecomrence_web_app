@@ -1,0 +1,20 @@
+{
+  "required": "እዚ መደብ ዘድሊ እዩ",
+  "email": "ቅኑዕ ኢመይል ኣድራሻ ኣእቱ",
+  "phone": "ቅኑዕ ናይ ኢትዮጵያ ተሌፎን ቁጽሪ ኣእቱ (+251 ወይ 09...)",
+  "phoneFormat": "ተሌፎን 10 ኣሃዛት ክኸውን ኣለዎ፣ ብ 09 ወይ +251 ጀሚሩ",
+  "passwordMin": "መሕለፊ ቃል እንተንኻዕ ብውሒ 8 ሕንጻጻት ክኸውን ኣለዎ",
+  "passwordMatch": "መሕለፊ ቃላት ኣይሰማማዑን",
+  "minLength": "እንተንኻዕ ብውሒ {min} ሕንጻጻት ክኸውን ኣለዎ",
+  "maxLength": "እንተዚሁል {max} ሕንጻጻት ክኸውን ኣለዎ",
+  "positiveNumber": "ኣወንታዊ ቁጽሪ ክኸውን ኣለዎ",
+  "invalidCoupon": "ዘይቅኑዕ ወይ ግዜኡ ዝወደአ ኮድ ኩፖን",
+  "selectAddress": "ኣድራሻ ምድራት ምረጽ",
+  "selectPayment": "ኣገባብ ክፍሊት ምረጽ",
+  "invalidLocale": "ዘይድገፍ ቋንቋ",
+  "regionRequired": "ክልል ዘድሊ እዩ",
+  "zoneRequired": "ዞን ዘድሊ እዩ",
+  "woredaRequired": "ወረዳ ዘድሊ እዩ",
+  "kebeleRequired": "ጣብያ ዘድሊ እዩ",
+  "landmarkHelp": "ናብ ሰራሕተኛታት ምድራት ንክረኽቡካ ዘሕግዝ ቅርባ መልክዕ"
+}

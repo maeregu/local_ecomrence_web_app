@@ -17,10 +17,18 @@ router.post('/items', validate(z.object({
   productId: z.string().uuid(),
   quantity: z.number().int().positive().default(1)
 })), asyncHandler(async (req, res) => {
-  const product = await query('SELECT id, stock FROM products WHERE id = $1 AND is_active = true', [req.body.productId]);
+  const product = await query('SELECT id, stock, name FROM products WHERE id = $1 AND is_active = true', [req.body.productId]);
   if (!product.rows[0]) throw new HttpError(404, 'Product not found');
-  if (product.rows[0].stock < req.body.quantity) throw new HttpError(422, 'Not enough stock available');
   const cart = await ensureCart(req.user.id);
+  const existing = await query(
+    'SELECT quantity FROM cart_items WHERE cart_id = $1 AND product_id = $2',
+    [cart.id, req.body.productId]
+  );
+  const currentQty = existing.rows[0]?.quantity ?? 0;
+  const nextQty = currentQty + req.body.quantity;
+  if (product.rows[0].stock < nextQty) {
+    throw new HttpError(422, `${product.rows[0].name} has only ${product.rows[0].stock} left`);
+  }
   await query(
     `INSERT INTO cart_items (cart_id, product_id, quantity) VALUES ($1, $2, $3)
      ON CONFLICT (cart_id, product_id) DO UPDATE SET quantity = cart_items.quantity + EXCLUDED.quantity`,
@@ -31,6 +39,17 @@ router.post('/items', validate(z.object({
 
 router.patch('/items/:id', validate(z.object({ quantity: z.number().int().positive() })), asyncHandler(async (req, res) => {
   const cart = await ensureCart(req.user.id);
+  const item = await query(
+    `SELECT ci.id, p.stock, p.name
+     FROM cart_items ci
+     JOIN products p ON p.id = ci.product_id
+     WHERE ci.id = $1 AND ci.cart_id = $2`,
+    [req.params.id, cart.id]
+  );
+  if (!item.rows[0]) throw new HttpError(404, 'Cart item not found');
+  if (item.rows[0].stock < req.body.quantity) {
+    throw new HttpError(422, `${item.rows[0].name} has only ${item.rows[0].stock} left`);
+  }
   await query('UPDATE cart_items SET quantity = $1 WHERE id = $2 AND cart_id = $3', [req.body.quantity, req.params.id, cart.id]);
   res.json({ data: await getCart(cart.id) });
 }));

@@ -1,0 +1,90 @@
+{
+  "overview": {
+    "title": "የአስተዳዳሪ ዳሽቦርድ",
+    "description": "የገበያ አጠቃላይ እይታ እና የመድረክ ጤንነት።"
+  },
+  "users": {
+    "title": "ተጠቃሚዎች",
+    "description": "የገበያ የተጠቃሚ ሂሳቦችን ያስተዳድሩ።"
+  },
+  "customers": {
+    "title": "ደንበኞች",
+    "description": "ደንበኞችን ይፈልጉ፣ የትዕዛዝ ታሪክን እና ወጪን ይመልከቱ።"
+  },
+  "vendors": {
+    "title": "ሻጮች",
+    "description": "የገበያ ሻጮችን ያጽድቁ፣ ይከልክሉ፣ ያግዱ እና እንደገና ያግቡ።"
+  },
+  "products": {
+    "title": "የምርት ቁጥጥር",
+    "description": "የገበያ ዝርዝሮችን ያጽድቁ፣ ይደብቁ፣ ያሳዩ እና ይከልክሉ።"
+  },
+  "categories": {
+    "title": "ምድቦች",
+    "description": "የገበያ የምርት ምድቦችን ያስተዳድሩ።"
+  },
+  "orders": {
+    "title": "ትዕዛዞች",
+    "description": "ሁሉንም የገበያ ትዕዛዞች ይመልከቱ እና ይፈልጉ።"
+  },
+  "payments": {
+    "title": "ክፍያዎች",
+    "description": "የክፍያ ዘዴዎች፣ ሁኔታዎች እና የግብይት ድምሮች።"
+  },
+  "reviews": {
+    "title": "የግምገማ ቁጥጥር",
+    "description": "አላግባብ ግምገማዎችን እና ሪፖርቶችን ይቆጣጠሩ።"
+  },
+  "coupons": {
+    "title": "የገበያ ኩፖኖች",
+    "description": "በመድረክ ደረጃ የቅናሽ ኮዶች እና የአጠቃቀም ሪፖርቶች።"
+  },
+  "deliveryZones": {
+    "title": "የመላኪያ ዞኖች",
+    "description": "በገበያው ውስጥ የሻጮች የመላኪያ ዞኖች አጠቃላይ እይታ።"
+  },
+  "inventory": {
+    "title": "ክምችት",
+    "description": "በመድረክ ደረጃ የክምችት ደረጃዎች እና ዝቅተኛ ክምችት ማንቂያዎች።"
+  },
+  "reports": {
+    "title": "ሪፖርቶች",
+    "description": "የገበያ ሪፖርቶችን ይፍጠሩ እና ያውጡ።"
+  },
+  "analytics": {
+    "title": "ትንታኔ",
+    "description": "የገበያ ቁልፍ አመልካቾች እና የእድገት መለኪያዎች።"
+  },
+  "notifications": {
+    "title": "ማሳወቂያዎች",
+    "description": "ለሻጮች፣ ለደንበኞች ወይም ለሁሉም ተጠቃሚዎች ማስታወቂያዎችን ይላኩ።"
+  },
+  "content": {
+    "title": "የይዘት አስተዳደር",
+    "description": "ለገጾች፣ ባነሮች እና የገበያ ይዘት የCMS ቅንብር ነጥብ።"
+  },
+  "support": {
+    "title": "የድጋፍ ማዕከል",
+    "description": "የድጋፍ ትኬቶችን፣ ምደባዎችን እና ቅድሚያ ይቆጣጠሩ።"
+  },
+  "disputes": {
+    "title": "የክርክር መፍትሄ",
+    "description": "የደንበኛ ክርክሮች፣ የመመለስ ጥያቄዎች እና ማስረጃ።"
+  },
+  "auditLogs": {
+    "title": "የኦዲት መዝገቦች",
+    "description": "የሁሉም አስተዳዳሪ እርምጃዎች የማይለወጥ መዝገብ።"
+  },
+  "health": {
+    "title": "የመድረክ ጤንነት",
+    "description": "የውሂብ ጎታ፣ API፣ ማከማቻ እና የአፈጻጸም መለኪያዎች።"
+  },
+  "settings": {
+    "title": "የመድረክ ቅንብሮች",
+    "description": "የኮሚሽን ተመኖች፣ የጥገና ሁኔታ እና ብራንዲንግ።"
+  },
+  "translations": {
+    "title": "ትርጉሞች",
+    "description": "የቋንቋ ሽፋንን ያስገቡ፣ ያውጡ እና ይከታተሉ።"
+  }
+}

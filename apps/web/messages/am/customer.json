@@ -1,0 +1,45 @@
+{
+  "overview": {
+    "title": "የመለያ አጠቃላይ እይታ",
+    "description": "ትዕዛዞችዎ፣ የፍላጎት ዝርዝርዎ እና የመለያ እንቅስቃሴዎ።"
+  },
+  "orders": {
+    "title": "ትዕዛዞች",
+    "description": "ከመቀለ ሻጮች መላኪያዎችን ይከታተሉ።"
+  },
+  "addresses": {
+    "title": "የተቀመጡ አድራሻዎች",
+    "description": "ለፈጣን ክፍያ የመላኪያ ቦታዎችን ያስቀምጡ።"
+  },
+  "profile": {
+    "title": "መገለጫ",
+    "description": "የመለያ ዝርዝሮችዎን እና የቋንቋ ምርጫዎን ያስተዳድሩ።"
+  },
+  "security": {
+    "title": "ደህንነት",
+    "description": "መለያዎን ይጠብቁ እና የቅርብ ጊዜ እንቅስቃሴን ይመልከቱ።"
+  },
+  "notifications": {
+    "title": "ማሳወቂያዎች",
+    "description": "የትዕዛዝ ዝማኔዎች፣ ማስተዋወቂያዎች እና የደህንነት ማንቂያዎች።"
+  },
+  "wishlist": {
+    "title": "የፍላጎት ዝርዝር",
+    "description": "የተቀመጡ ምርቶችን በስብስቦች ያደራጁ በዋጋ እና ክምችት ማንቂያዎች።"
+  },
+  "messages": {
+    "title": "መልዕክቶች",
+    "description": "ስለ ትዕዛዞችዎ ከሻጮች ጋር ውይይቶች።"
+  },
+  "recentlyViewed": {
+    "title": "በቅርብ የታዩ",
+    "description": "በቅርብ ጊዜ የተመለከቷቸው ምርቶች።"
+  },
+  "settings": {
+    "title": "ቅንብሮች",
+    "description": "ቋንቋ፣ ማሳወቂያዎች እና የግላዊነት ምርጫዎች።",
+    "saved": "ቅንብሮች ተቀምጠዋል።",
+    "languageLabel": "የተመረጠ ቋንቋ",
+    "languageHelp": "ለውጦች ወዲያውኑ በመላው ገበያ ይተገበራሉ።"
+  }
+}

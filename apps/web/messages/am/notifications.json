@@ -1,0 +1,25 @@
+{
+  "title": "ማሳወቂያዎች",
+  "markRead": "እንደ ተነበበ ምልክት አድርግ",
+  "markAllRead": "ሁሉንም እንደ ተነበበ ምልክት አድርግ",
+  "archive": "ማህደር",
+  "unread": "ያልተነበቡ",
+  "all": "ሁሉም",
+  "security": "ደህንነት",
+  "orders": "ትዕዛዞች",
+  "promotions": "ማስተዋወቂያዎች",
+  "empty": "ማሳወቂያ የለም",
+  "preferences": "የማሳወቂያ ምርጫዎች",
+  "channels": {
+    "in_app": "በመተግበሪያ ውስጥ",
+    "email": "ኢሜይል",
+    "sms": "ኤስኤምኤስ",
+    "push": "ፑሽ"
+  },
+  "categories": {
+    "order": "የትዕዛዝ ዝማኔዎች",
+    "security": "የደህንነት ማንቂያዎች",
+    "marketing": "ማስተዋወቂያዎች",
+    "system": "ስርዓት"
+  }
+}

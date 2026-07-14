@@ -1,0 +1,30 @@
+{
+  "title": "ክፍሊታት",
+  "methods": {
+    "cash_on_delivery": "ክፍሊት ብምድራት",
+    "telebirr": "Telebirr",
+    "cbe_birr": "CBE Birr",
+    "chapa": "Chapa",
+    "stripe": "ካርድ (Stripe)",
+    "paypal": "PayPal",
+    "bank_transfer": "ባንካዊ ምሕላፍ"
+  },
+  "status": {
+    "pending": "ይጽበ ባዕል",
+    "authorized": "ፍቓድ ተዋሂቡ",
+    "captured": "ተኸፊሉ",
+    "failed": "ፈሺሉ",
+    "cancelled": "ተሰሪዙ",
+    "refunded": "ተመሊሱ",
+    "partially_refunded": "ብኸፊሉ ተመሊሱ",
+    "expired": "ግዜኡ ወዲኡ"
+  },
+  "refund": "መመለሲ",
+  "capture": "ክፍሊት ሓዝ",
+  "authorize": "ፍቓድ ሃብ",
+  "transactionHistory": "ታሪኽ ግብረ ሽያጣት",
+  "providerReference": "ናይ ኣቕራቢ መወከሲ",
+  "amount": "መጠን",
+  "receipt": "ደረሰኒ ክፍሊት",
+  "receiptThankYou": "ንክፍሊትካ የቐንየልና።"
+}

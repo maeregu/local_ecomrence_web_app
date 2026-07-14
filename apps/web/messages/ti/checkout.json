@@ -1,0 +1,23 @@
+{
+  "title": "ክፍሊት",
+  "description": "ትእዛዝካ ብኣድራሻን ክፍሊትን ዛዘም።",
+  "shippingAddress": "ኣድራሻ ምድራት",
+  "billingAddress": "ኣድራሻ ክፍሊት",
+  "deliveryMethod": "ኣገባብ ምድራት",
+  "paymentMethod": "ኣገባብ ክፍሊት",
+  "orderSummary": "ሓፈሻ ትእዛዝ",
+  "placeOrder": "ትእዛዝ ኣረክብ",
+  "processing": "ትእዛዝካ ይሰርሕ ኣሎ...",
+  "cod": "ብምድራት ክፍሊት",
+  "telebirr": "ቴሌብር",
+  "cbeBirr": "ሲቢኢ ብር",
+  "chapa": "ቻፓ",
+  "bankTransfer": "ባንክ ምልውዋጥ",
+  "couponCode": "ኮድ ኩፖን",
+  "applyCoupon": "ኩፖን ተግብር",
+  "deliveryNotes": "መዘኻኸሪ ምድራት",
+  "selectAddress": "ዝተዓቀበ ኣድራሻ ምረጽ",
+  "addNewAddress": "ሓድሽ ኣድራሻ ወስኽ",
+  "confirmOrder": "ትእዛዝ ኣረጋግጽ",
+  "idempotencyNote": "ትእዛዝካ ካብ ድማት ምእካብ ይተከላለይ ኣሎ።"
+}

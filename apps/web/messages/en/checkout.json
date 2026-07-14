@@ -1,0 +1,23 @@
+{
+  "title": "Checkout",
+  "description": "Complete your order with delivery and payment details.",
+  "shippingAddress": "Shipping address",
+  "billingAddress": "Billing address",
+  "deliveryMethod": "Delivery method",
+  "paymentMethod": "Payment method",
+  "orderSummary": "Order summary",
+  "placeOrder": "Place order",
+  "processing": "Processing your order...",
+  "cod": "Cash on delivery",
+  "telebirr": "Telebirr",
+  "cbeBirr": "CBE Birr",
+  "chapa": "Chapa",
+  "bankTransfer": "Bank transfer",
+  "couponCode": "Coupon code",
+  "applyCoupon": "Apply coupon",
+  "deliveryNotes": "Delivery notes",
+  "selectAddress": "Select a saved address",
+  "addNewAddress": "Add new address",
+  "confirmOrder": "Confirm order",
+  "idempotencyNote": "Your order is protected against duplicate submissions."
+}

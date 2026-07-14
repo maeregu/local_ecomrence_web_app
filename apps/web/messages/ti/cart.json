@@ -1,0 +1,12 @@
+{
+  "title": "ጋርይካ",
+  "empty": "ጋርይካ ባዶ እዩ",
+  "emptyDescription": "ፍርያት ርአን ናብ ጋሪኻ ወስኽ።",
+  "itemCount": "{count, plural, one {# ኣቕሑት} other {# ኣቕሑት}}",
+  "remove": "ኣውጽእ",
+  "updateQuantity": "ብዝሒ ኣሐድስ",
+  "proceedToCheckout": "ናብ ክፍሊት ቀጽል",
+  "estimatedTotal": "ተገምቲ ድምር",
+  "deliveryFee": "ክፍሊት ምድራት",
+  "discount": "ቅናስ"
+}

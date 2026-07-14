@@ -1,0 +1,30 @@
+{
+  "welcome": {
+    "subject": "Welcome to Mekelle Market",
+    "body": "Hello {{name}}, welcome to Mekelle Market. Start shopping from trusted local vendors."
+  },
+  "orderConfirmation": {
+    "subject": "Order {{orderNumber}} confirmed",
+    "body": "Your order {{orderNumber}} for {{total}} ETB has been confirmed."
+  },
+  "orderShipped": {
+    "subject": "Order {{orderNumber}} shipped",
+    "body": "Your order {{orderNumber}} is on its way."
+  },
+  "orderDelivered": {
+    "subject": "Order {{orderNumber}} delivered",
+    "body": "Your order {{orderNumber}} has been delivered."
+  },
+  "paymentReceipt": {
+    "subject": "Payment receipt for order {{orderNumber}}",
+    "body": "We received your payment of {{amount}} ETB for order {{orderNumber}}."
+  },
+  "otp": {
+    "subject": "Your verification code",
+    "body": "Your Mekelle Market verification code is {{code}}. It expires in 10 minutes."
+  },
+  "passwordReset": {
+    "subject": "Reset your password",
+    "body": "Use this link to reset your password: {{link}}"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title": "ጋሪዎ",
+  "empty": "ጋሪዎ ባዶ ነው",
+  "emptyDescription": "ምርቶችን ይቃኙ እና ወደ ጋሪዎ ያክሉ።",
+  "itemCount": "{count, plural, one {# ዕቃ} other {# ዕቃዎች}}",
+  "remove": "አስወግድ",
+  "updateQuantity": "ብዛት አዘምን",
+  "proceedToCheckout": "ወደ ክፍያ ቀጥል",
+  "estimatedTotal": "ግምታዊ ድምር",
+  "deliveryFee": "የመላኪያ ክፍያ",
+  "discount": "ቅናሽ"
+}

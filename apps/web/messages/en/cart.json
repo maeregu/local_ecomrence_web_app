@@ -1,0 +1,12 @@
+{
+  "title": "Your cart",
+  "empty": "Your cart is empty",
+  "emptyDescription": "Browse products and add items to your cart.",
+  "itemCount": "{count, plural, one {# item} other {# items}}",
+  "remove": "Remove",
+  "updateQuantity": "Update quantity",
+  "proceedToCheckout": "Proceed to checkout",
+  "estimatedTotal": "Estimated total",
+  "deliveryFee": "Delivery fee",
+  "discount": "Discount"
+}

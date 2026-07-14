@@ -1,0 +1,25 @@
+{
+  "title": "Notifications",
+  "markRead": "Mark as read",
+  "markAllRead": "Mark all as read",
+  "archive": "Archive",
+  "unread": "Unread",
+  "all": "All",
+  "security": "Security",
+  "orders": "Orders",
+  "promotions": "Promotions",
+  "empty": "No notifications",
+  "preferences": "Notification preferences",
+  "channels": {
+    "in_app": "In-app",
+    "email": "Email",
+    "sms": "SMS",
+    "push": "Push"
+  },
+  "categories": {
+    "order": "Order updates",
+    "security": "Security alerts",
+    "marketing": "Promotions",
+    "system": "System"
+  }
+}

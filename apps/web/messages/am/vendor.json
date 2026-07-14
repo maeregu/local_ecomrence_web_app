@@ -1,0 +1,62 @@
+{
+  "overview": {
+    "title": "የሻጭ ዳሽቦርድ",
+    "description": "የሱቅ አፈጻጸም እና በመጠባበቅ ላይ ያሉ ስራዎች።"
+  },
+  "products": {
+    "title": "ምርቶች",
+    "description": "የምርት ዝርዝሮችዎን ያስተዳድሩ።"
+  },
+  "addProduct": {
+    "title": "ምርት ጨምር",
+    "description": "ለሱቅዎ አዲስ ዝርዝር ይፍጠሩ።"
+  },
+  "orders": {
+    "title": "ትዕዛዞች",
+    "description": "የሚመጡ የደንበኛ ትዕዛዞችን ይፈጽሙ።"
+  },
+  "inventory": {
+    "title": "ክምችት",
+    "description": "የክምችት ደረጃዎችን፣ የተያዙ ክፍሎችን እና ዝቅተኛ ክምችት ማንቂያዎችን ይከታተሉ።"
+  },
+  "deliveryZones": {
+    "title": "የመላኪያ ዞኖች",
+    "description": "ከተሞችን፣ ቀበሌዎችን፣ ክፍያዎችን እና የመላኪያ ጊዜዎችን ያስተዳድሩ።"
+  },
+  "coupons": {
+    "title": "ኩፖኖች",
+    "description": "ለሱቅዎ የቅናሽ ኮዶችን ይፍጠሩ እና ያስተዳድሩ።"
+  },
+  "analytics": {
+    "title": "ትንታኔ",
+    "description": "ገቢ፣ ትዕዛዞች እና የምርት አፈጻጸም።"
+  },
+  "customers": {
+    "title": "ደንበኞች",
+    "description": "የቅርብ ጊዜ እና ከፍተኛ ገዢዎች ለመፈጸም አውድ ብቻ።"
+  },
+  "reviews": {
+    "title": "ግምገማዎች",
+    "description": "አማካይ ደረጃ፦ {rating}★"
+  },
+  "categories": {
+    "title": "ምድቦች",
+    "description": "ለምርት ምደባ የገበያ ምድቦች።"
+  },
+  "payouts": {
+    "title": "ክፍያዎች",
+    "description": "የክፍያ ሰፈራዎች እና የክፍያ ታሪክ።"
+  },
+  "settings": {
+    "title": "የሱቅ ቅንብሮች",
+    "description": "የሱቅ መገለጫዎን እና የንግድ መረጃን ያስተዳድሩ።"
+  },
+  "notifications": {
+    "title": "ማሳወቂያዎች",
+    "description": "የትዕዛዝ ማንቂያዎች፣ መልዕክቶች እና የመድረክ ዝማኔዎች።"
+  },
+  "messages": {
+    "title": "መልዕክቶች",
+    "description": "ስለ ትዕዛዞች የደንበኛ ውይይቶች።"
+  }
+}

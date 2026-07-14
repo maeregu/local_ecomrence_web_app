@@ -1,0 +1,45 @@
+{
+  "overview": {
+    "title": "ሓፈሻዊ ሕሳብ",
+    "description": "ትእዛዛትካ፣ ዝርዝር ትምኒትካ፣ ከምኡውን ናይ ሕሳብካ ንጥፈታት።"
+  },
+  "orders": {
+    "title": "ትእዛዛት",
+    "description": "ካብ ሻጢታት መቐለ ዝመጹ ምድራታት ተኸታተል።"
+  },
+  "addresses": {
+    "title": "ዝተዓቀቡ ኣድራሻታት",
+    "description": "ንቕልጡፍ ክፍሊት ኣድራሻታት ምድራት ዓቅብ።"
+  },
+  "profile": {
+    "title": "ፕሮፋይል",
+    "description": "ዝርዝራት ሕሳብካን ምርጫ ቋንቋን ኣስተዳድር።"
+  },
+  "security": {
+    "title": "ጸጥታ",
+    "description": "ሕሳብካ ሓልውን ናይ ቀረባ ንጥፈታት ርአን።"
+  },
+  "notifications": {
+    "title": "ምልክታታት",
+    "description": "ምዕራፋት ትእዛዝ፣ ምልላያት፣ ከምኡውን መጠንቀቕታ ጸጥታ።"
+  },
+  "wishlist": {
+    "title": "ዝርዝር ትምኒት",
+    "description": "ዝተዓቀቡ ፍርያት ኣብ ስብስባት ኣዳልው፣ ብምልክታታት ዋጋን መኽዘንን።"
+  },
+  "messages": {
+    "title": "መልእኽትታት",
+    "description": "ብዛዕባ ትእዛዛትካ ምስ ሻጢታት ዝግበር ዕላላት።"
+  },
+  "recentlyViewed": {
+    "title": "ናይ ቀረባ ዝተራእየ",
+    "description": "ናይ ቀረባ ዝረኣኻዮም ፍርያት።"
+  },
+  "settings": {
+    "title": "ቅንብራት",
+    "description": "ቋንቋ፣ ምልክታታት፣ ከምኡውን ምርጫታት ብሕታውነት።",
+    "saved": "ቅንብራት ተዓቂቡ።",
+    "languageLabel": "ዝተመረጸ ቋንቋ",
+    "languageHelp": "ለውጢ ብቕጽበት ኣብ ምሉእ ገበያ ይተግበር።"
+  }
+}

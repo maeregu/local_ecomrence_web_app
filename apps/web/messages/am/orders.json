@@ -1,0 +1,26 @@
+{
+  "title": "ትዕዛዞች",
+  "myOrders": "ትዕዛዞቼ",
+  "orderNumber": "ትዕዛዝ {number}",
+  "orderDetails": "የትዕዛዝ ዝርዝር",
+  "orderConfirmation": "ትዕዛዝ ተረጋግጧል",
+  "trackDelivery": "ከመቀለ ሻጮች መላኪያዎችን ይከታተሉ።",
+  "status": {
+    "pending": "በመጠባበቅ ላይ",
+    "confirmed": "ተረጋግጧል",
+    "processing": "በሂደት ላይ",
+    "shipped": "ተልኳል",
+    "delivered": "ደርሷል",
+    "cancelled": "ተሰርዟል",
+    "refunded": "ተመልሷል"
+  },
+  "timeline": "የትዕዛዝ ጊዜ መስመር",
+  "items": "ዕቃዎች",
+  "shippingTo": "መላኪያ ወደ",
+  "paymentStatus": "የክፍያ ሁኔታ",
+  "viewOrder": "ትዕዛዝ ተመልከት",
+  "reorder": "እንደገና እዘዝ",
+  "cancelOrder": "ትዕዛዝ ሰርዝ",
+  "noOrders": "ገና ትዕዛዞች የሉም",
+  "confirmationMessage": "ለትዕዛዝዎ እናመሰግናለን። ትዕዛዝዎ ሲሄድ ዝማኔዎችን ይቀበላሉ።"
+}

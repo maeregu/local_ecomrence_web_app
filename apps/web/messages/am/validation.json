@@ -1,0 +1,20 @@
+{
+  "required": "ይህ መስክ ያስፈልጋል",
+  "email": "ትክክለኛ የኢሜይል አድራሻ ያስገቡ",
+  "phone": "ትክክለኛ የኢትዮጵያ ስልክ ቁጥር ያስገቡ (+251 ወይም 09...)",
+  "phoneFormat": "ስልክ በ09 ወይም +251 የሚጀምር 10 አሃዞች መሆን አለበት",
+  "passwordMin": "የይለፍ ቃል ቢያንስ 8 ቁምፊዎች መሆን አለበት",
+  "passwordMatch": "የይለፍ ቃሎች አይዛመዱም",
+  "minLength": "ቢያንስ {min} ቁምፊዎች መሆን አለበት",
+  "maxLength": "ከፍተኛው {max} ቁምፊዎች መሆን አለበት",
+  "positiveNumber": "አዎንታዊ ቁጥር መሆን አለበት",
+  "invalidCoupon": "ልክ ያልሆነ ወይም ጊዜው ያለፈበት የኩፖን ኮድ",
+  "selectAddress": "የመላኪያ አድራሻ ይምረጡ",
+  "selectPayment": "የክፍያ ዘዴ ይምረጡ",
+  "invalidLocale": "ያልተደገፈ ቋንቋ",
+  "regionRequired": "ክልል ያስፈልጋል",
+  "zoneRequired": "ዞን ያስፈልጋል",
+  "woredaRequired": "ወረዳ ያስፈልጋል",
+  "kebeleRequired": "ቀበሌ ያስፈልጋል",
+  "landmarkHelp": "የመላኪያ ሰራተኞች እንዲያገኙዎት የሚረዳ አቅራቢያ ምልክት"
+}

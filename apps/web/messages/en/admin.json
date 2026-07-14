@@ -1,0 +1,90 @@
+{
+  "overview": {
+    "title": "Admin dashboard",
+    "description": "Marketplace overview and platform health."
+  },
+  "users": {
+    "title": "Users",
+    "description": "Manage marketplace user accounts."
+  },
+  "customers": {
+    "title": "Customers",
+    "description": "Search customers, view order history and spending."
+  },
+  "vendors": {
+    "title": "Vendors",
+    "description": "Approve, reject, suspend, and reactivate marketplace vendors."
+  },
+  "products": {
+    "title": "Product moderation",
+    "description": "Approve, hide, feature, and reject marketplace listings."
+  },
+  "categories": {
+    "title": "Categories",
+    "description": "Manage marketplace product categories."
+  },
+  "orders": {
+    "title": "Orders",
+    "description": "View and search all marketplace orders."
+  },
+  "payments": {
+    "title": "Payments",
+    "description": "Payment methods, statuses, and transaction totals."
+  },
+  "reviews": {
+    "title": "Review moderation",
+    "description": "Moderate abusive reviews and reports."
+  },
+  "coupons": {
+    "title": "Marketplace coupons",
+    "description": "Platform-wide discount codes and usage reports."
+  },
+  "deliveryZones": {
+    "title": "Delivery zones",
+    "description": "Overview of vendor delivery zones across the marketplace."
+  },
+  "inventory": {
+    "title": "Inventory",
+    "description": "Platform-wide stock levels and low-stock alerts."
+  },
+  "reports": {
+    "title": "Reports",
+    "description": "Generate and export marketplace reports."
+  },
+  "analytics": {
+    "title": "Analytics",
+    "description": "Marketplace KPIs and growth metrics."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "description": "Broadcast announcements to vendors, customers, or all users."
+  },
+  "content": {
+    "title": "Content management",
+    "description": "CMS extension point for pages, banners, and marketplace content."
+  },
+  "support": {
+    "title": "Support center",
+    "description": "Manage support tickets, assignments, and priority."
+  },
+  "disputes": {
+    "title": "Dispute resolution",
+    "description": "Customer disputes, refund requests, and evidence."
+  },
+  "auditLogs": {
+    "title": "Audit logs",
+    "description": "Immutable record of all admin actions."
+  },
+  "health": {
+    "title": "Platform health",
+    "description": "Database, API, storage, and performance metrics."
+  },
+  "settings": {
+    "title": "Platform settings",
+    "description": "Commission rates, maintenance mode, and branding."
+  },
+  "translations": {
+    "title": "Translations",
+    "description": "Import, export, and monitor locale coverage."
+  }
+}

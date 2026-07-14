@@ -1,0 +1,62 @@
+{
+  "overview": {
+    "title": "ናይ ሻጢ ዳሽቦርድ",
+    "description": "ብቕዓት ድኳንን ዝጸንሑ ዕማማትን።"
+  },
+  "products": {
+    "title": "ፍርያት",
+    "description": "ዝርዝራት ፍርያትካ ኣስተዳድር።"
+  },
+  "addProduct": {
+    "title": "ፍርያት ወስኽ",
+    "description": "ንድኳንካ ሓድሽ ዝርዝር ፍጠር።"
+  },
+  "orders": {
+    "title": "ትእዛዛት",
+    "description": "ዝመጹ ናይ ገዘኽቲ ትእዛዛት ፈጽም።"
+  },
+  "inventory": {
+    "title": "መኽዘን",
+    "description": "ደረጃታት መኽዘን፣ ዝተሓዙ ኣሃዱታት፣ ከምኡውን መጠንቀቕታ ትሑት መኽዘን ተኸታተል።"
+  },
+  "deliveryZones": {
+    "title": "ዞናታት ምድራት",
+    "description": "ከተማታት፣ ጣብያታት፣ ክፍሊታት፣ ከምኡውን ግዜ ምድራት ኣስተዳድር።"
+  },
+  "coupons": {
+    "title": "ኩፖናት",
+    "description": "ንድኳንካ ኮዳት ቅናሳ ፍጠርን ኣስተዳድርን።"
+  },
+  "analytics": {
+    "title": "ትንታነ",
+    "description": "ኣታዊ፣ ትእዛዛት፣ ከምኡውን ብቕዓት ፍርያት።"
+  },
+  "customers": {
+    "title": "ገዘኽቲ",
+    "description": "ናይ ቀረባን ዝለዓሉን ዓደግቲ ንናይ ምፍጻም መረዳእታ ጥራይ።"
+  },
+  "reviews": {
+    "title": "ግምገማታት",
+    "description": "ማእከላይ ደረጃ፦ {rating}★"
+  },
+  "categories": {
+    "title": "ምድባት",
+    "description": "ናይ ገበያ ምድባት ንምምደል ፍርያት።"
+  },
+  "payouts": {
+    "title": "ክፍሊታት መውጺ",
+    "description": "ምርግጋጽ ክፍሊታትን ታሪኽ መውጺን።"
+  },
+  "settings": {
+    "title": "ቅንብራት ድኳን",
+    "description": "ፕሮፋይል ድኳንካን ሓበሬታ ቢዝነስን ኣስተዳድር።"
+  },
+  "notifications": {
+    "title": "ምልክታታት",
+    "description": "መጠንቀቕታ ትእዛዝ፣ መልእኽትታት፣ ከምኡውን ምዕራፋት መድረኽ።"
+  },
+  "messages": {
+    "title": "መልእኽትታት",
+    "description": "ብዛዕባ ትእዛዛት ናይ ገዘኽቲ ዕላላት።"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "welcome": {
+    "subject": "እንኳን ወደ የመቀለ ገበያ በደህና መጡ",
+    "body": "ሰላም {{name}}፣ እንኳን ወደ የመቀለ ገበያ በደህና መጡ። ከታመኑ የአካባቢ ሻጮች ግዢ ይጀምሩ።"
+  },
+  "orderConfirmation": {
+    "subject": "ትዕዛዝ {{orderNumber}} ተረጋግጧል",
+    "body": "የእርስዎ ትዕዛዝ {{orderNumber}} ለ {{total}} ብር ተረጋግጧል።"
+  },
+  "orderShipped": {
+    "subject": "ትዕዛዝ {{orderNumber}} ተልኳል",
+    "body": "ትዕዛዝዎ {{orderNumber}} በመንገድ ላይ ነው።"
+  },
+  "orderDelivered": {
+    "subject": "ትዕዛዝ {{orderNumber}} ደርሷል",
+    "body": "ትዕዛዝዎ {{orderNumber}} ደርሷል።"
+  },
+  "paymentReceipt": {
+    "subject": "የክፍያ ደረሰኝ ለትዕዛዝ {{orderNumber}}",
+    "body": "ለትዕዛዝ {{orderNumber}} የ {{amount}} ብር ክፍያዎን ተቀብለናል።"
+  },
+  "otp": {
+    "subject": "የማረጋገጫ ኮድዎ",
+    "body": "የመቀለ ገበያ የማረጋገጫ ኮድዎ {{code}} ነው። በ10 ደቂቃ ውስጥ ያበቃል።"
+  },
+  "passwordReset": {
+    "subject": "የይለፍ ቃልዎን ዳግም ያቀናብሩ",
+    "body": "የይለፍ ቃልዎን ለመቀየር ይህን አገናኝ ይጠቀሙ፦ {{link}}"
+  }
+}

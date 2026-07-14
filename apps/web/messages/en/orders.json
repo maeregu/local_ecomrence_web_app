@@ -1,0 +1,26 @@
+{
+  "title": "Orders",
+  "myOrders": "My orders",
+  "orderNumber": "Order {number}",
+  "orderDetails": "Order details",
+  "orderConfirmation": "Order confirmed",
+  "trackDelivery": "Track deliveries from Mekelle vendors.",
+  "status": {
+    "pending": "Pending",
+    "confirmed": "Confirmed",
+    "processing": "Processing",
+    "shipped": "Shipped",
+    "delivered": "Delivered",
+    "cancelled": "Cancelled",
+    "refunded": "Refunded"
+  },
+  "timeline": "Order timeline",
+  "items": "Items",
+  "shippingTo": "Shipping to",
+  "paymentStatus": "Payment status",
+  "viewOrder": "View order",
+  "reorder": "Reorder",
+  "cancelOrder": "Cancel order",
+  "noOrders": "No orders yet",
+  "confirmationMessage": "Thank you for your order. You will receive updates as your order progresses."
+}

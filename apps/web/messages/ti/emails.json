@@ -1,0 +1,30 @@
+{
+  "welcome": {
+    "subject": "ናብ መቐለ ገበያ እንቋዕ ብደሓን መጻእካ",
+    "body": "ሰላም {{name}}፣ ናብ መቐለ ገበያ እንቋዕ ብደሓን መጻእካ። ካብ ተኣማኒ ናይ ቦታ ሻጢታት ግዝያ ጀምር።"
+  },
+  "orderConfirmation": {
+    "subject": "ትእዛዝ {{orderNumber}} ተረጋጊጹ",
+    "body": "ትእዛዝካ {{orderNumber}} ብ {{total}} ብር ኢትዮጵያ ተረጋጊጹ።"
+  },
+  "orderShipped": {
+    "subject": "ትእዛዝ {{orderNumber}} ተሰዲዱ",
+    "body": "ትእዛዝካ {{orderNumber}} ኣብ መንገዲ ኣሎ።"
+  },
+  "orderDelivered": {
+    "subject": "ትእዛዝ {{orderNumber}} ተበጺሑ",
+    "body": "ትእዛዝካ {{orderNumber}} ተበጺሑ።"
+  },
+  "paymentReceipt": {
+    "subject": "ደረሰኒ ክፍሊት ንትእዛዝ {{orderNumber}}",
+    "body": "ንትእዛዝ {{orderNumber}} ክፍሊትካ {{amount}} ብር ኢትዮጵያ ተቐቢልና።"
+  },
+  "otp": {
+    "subject": "ኮድ ምርግጋጽካ",
+    "body": "ናይ መቐለ ገበያ ኮድ ምርግጋጽካ {{code}} እዩ። ኣብ 10 ደቒቕ ይውዳእ።"
+  },
+  "passwordReset": {
+    "subject": "መሕለፊ ቃልካ ዳግማይ ኣዳልው",
+    "body": "መሕለፊ ቃልካ ንምሓዳስ እዚ ሊንክ ተጠቐም፦ {{link}}"
+  }
+}

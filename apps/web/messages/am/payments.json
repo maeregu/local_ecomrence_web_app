@@ -1,0 +1,30 @@
+{
+  "title": "ክፍያዎች",
+  "methods": {
+    "cash_on_delivery": "በመላኪያ ላይ ክፍያ",
+    "telebirr": "Telebirr",
+    "cbe_birr": "CBE Birr",
+    "chapa": "Chapa",
+    "stripe": "ካርድ (Stripe)",
+    "paypal": "PayPal",
+    "bank_transfer": "ባንክ ማስተላለፍ"
+  },
+  "status": {
+    "pending": "በመጠባበቅ ላይ",
+    "authorized": "ፈቃድ ተሰጥቷል",
+    "captured": "ተከፍሏል",
+    "failed": "አልተሳካም",
+    "cancelled": "ተሰርዟል",
+    "refunded": "ተመልሷል",
+    "partially_refunded": "በከፊል ተመልሷል",
+    "expired": "ጊዜው አልፏል"
+  },
+  "refund": "መመለስ",
+  "capture": "ክፍያ ያዝ",
+  "authorize": "ፈቃድ ስጥ",
+  "transactionHistory": "የግብይት ታሪክ",
+  "providerReference": "የአቅራቢ ማጣቀሻ",
+  "amount": "መጠን",
+  "receipt": "የክፍያ ደረሰኝ",
+  "receiptThankYou": "ለክፍያዎ እናመሰግናለን።"
+}

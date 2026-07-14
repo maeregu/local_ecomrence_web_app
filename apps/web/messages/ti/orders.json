@@ -1,0 +1,26 @@
+{
+  "title": "ትእዛዛት",
+  "myOrders": "ትእዛዛተይ",
+  "orderNumber": "ትእዛዝ {number}",
+  "orderDetails": "ዝርዝር ትእዛዝ",
+  "orderConfirmation": "ትእዛዝ ተረጋጊጹ",
+  "trackDelivery": "ካብ ሻጢታት መቐለ ምድራት ክትከታተል።",
+  "status": {
+    "pending": "ይጽበ",
+    "confirmed": "ተረጋጊጹ",
+    "processing": "ይሰርሕ ኣሎ",
+    "shipped": "ተላኢኹ",
+    "delivered": "ተረኺቡ",
+    "cancelled": "ተሰሪዙ",
+    "refunded": "ተመሊሱ"
+  },
+  "timeline": "ናይ ትእዛዝ ግዜ",
+  "items": "ኣቕሑት",
+  "shippingTo": "ናብ",
+  "paymentStatus": "ሁኔታ ክፍሊት",
+  "viewOrder": "ትእዛዝ ርአ",
+  "reorder": "ደጊምካ ኣዘዝ",
+  "cancelOrder": "ትእዛዝ ሰርዝ",
+  "noOrders": "ክሳብ ሕጂ ትእዛዝ የለን",
+  "confirmationMessage": "ንትእዛዝካ የቐንየልና። ትእዛዝካ ከም ዝሰርሕ ከም ትሰምዕ ክትረክብ ኢኻ።"
+}

@@ -1,0 +1,25 @@
+{
+  "title": "ምልክታታት",
+  "markRead": "ከም ዝተነበበ ምልክት ግበር",
+  "markAllRead": "ኩሉ ከም ዝተነበበ ምልክት ግበር",
+  "archive": "መዝገብ",
+  "unread": "ዘይተነበበ",
+  "all": "ኩሉ",
+  "security": "ጸጥታ",
+  "orders": "ትእዛዛት",
+  "promotions": "ምልላያት",
+  "empty": "ምልክታታት የለዉን",
+  "preferences": "ምርጫታት ምልክታታት",
+  "channels": {
+    "in_app": "ኣብ መተግበሪ",
+    "email": "ኢመይል",
+    "sms": "ኤስኤምኤስ",
+    "push": "ፑሽ"
+  },
+  "categories": {
+    "order": "ምዕራፋት ትእዛዝ",
+    "security": "መጠንቀቕታ ጸጥታ",
+    "marketing": "ምልላያት",
+    "system": "ስርዓት"
+  }
+}

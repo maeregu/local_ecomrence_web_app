@@ -1,0 +1,11 @@
+{
+  "generic": "Something went wrong",
+  "network": "Unable to reach the server. Check your connection and try again.",
+  "timeout": "Request timed out. Please try again.",
+  "unauthorized": "Your session expired. Please sign in again.",
+  "forbidden": "You do not have permission to perform this action.",
+  "notFound": "The requested resource was not found.",
+  "validation": "Please check your input and try again.",
+  "server": "A server error occurred. Please try again later.",
+  "offline": "You are offline. Please check your connection."
+}

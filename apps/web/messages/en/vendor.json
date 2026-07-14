@@ -1,0 +1,62 @@
+{
+  "overview": {
+    "title": "Vendor dashboard",
+    "description": "Store performance and pending tasks."
+  },
+  "products": {
+    "title": "Products",
+    "description": "Manage your product listings."
+  },
+  "addProduct": {
+    "title": "Add product",
+    "description": "Create a new listing for your store."
+  },
+  "orders": {
+    "title": "Orders",
+    "description": "Fulfill incoming customer orders."
+  },
+  "inventory": {
+    "title": "Inventory",
+    "description": "Track stock levels, reserved units, and low-stock alerts."
+  },
+  "deliveryZones": {
+    "title": "Delivery zones",
+    "description": "Manage cities, kebeles, fees, and delivery times."
+  },
+  "coupons": {
+    "title": "Coupons",
+    "description": "Create and manage discount codes for your store."
+  },
+  "analytics": {
+    "title": "Analytics",
+    "description": "Revenue, orders, and product performance."
+  },
+  "customers": {
+    "title": "Customers",
+    "description": "Recent and top buyers for fulfillment context only."
+  },
+  "reviews": {
+    "title": "Reviews",
+    "description": "Average rating: {rating}★"
+  },
+  "categories": {
+    "title": "Categories",
+    "description": "Marketplace categories for product classification."
+  },
+  "payouts": {
+    "title": "Payouts",
+    "description": "Payment settlements and payout history."
+  },
+  "settings": {
+    "title": "Store settings",
+    "description": "Manage your store profile and business information."
+  },
+  "notifications": {
+    "title": "Notifications",
+    "description": "Order alerts, messages, and platform updates."
+  },
+  "messages": {
+    "title": "Messages",
+    "description": "Customer conversations about orders."
+  }
+}

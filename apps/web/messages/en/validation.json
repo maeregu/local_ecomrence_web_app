@@ -1,0 +1,20 @@
+{
+  "required": "This field is required",
+  "email": "Enter a valid email address",
+  "phone": "Enter a valid Ethiopian phone number (+251 or 09...)",
+  "phoneFormat": "Phone must be 10 digits starting with 09 or +251",
+  "passwordMin": "Password must be at least 8 characters",
+  "passwordMatch": "Passwords do not match",
+  "minLength": "Must be at least {min} characters",
+  "maxLength": "Must be at most {max} characters",
+  "positiveNumber": "Must be a positive number",
+  "invalidCoupon": "Invalid or expired coupon code",
+  "selectAddress": "Select a delivery address",
+  "selectPayment": "Select a payment method",
+  "invalidLocale": "Unsupported language",
+  "regionRequired": "Region is required",
+  "zoneRequired": "Zone is required",
+  "woredaRequired": "Woreda is required",
+  "kebeleRequired": "Kebele is required",
+  "landmarkHelp": "Nearby landmark to help delivery drivers find you"
+}

@@ -1,0 +1,48 @@
+{
+  "locales": [
+    "en",
+    "ti",
+    "am"
+  ],
+  "totalEnglishKeys": 412,
+  "missingByLocale": {
+    "ti": [],
+    "am": []
+  },
+  "identicalToEnglish": {
+    "ti": [],
+    "am": []
+  },
+  "placeholderMismatches": [],
+  "unusedCandidates": [],
+  "coverage": {
+    "en": {
+      "translated": 412,
+      "fullyLocalized": 412,
+      "total": 412,
+      "missing": 0,
+      "identicalToEnglish": 0,
+      "percent": 100,
+      "localizedPercent": 100
+    },
+    "ti": {
+      "translated": 412,
+      "fullyLocalized": 412,
+      "total": 412,
+      "missing": 0,
+      "identicalToEnglish": 0,
+      "percent": 100,
+      "localizedPercent": 100
+    },
+    "am": {
+      "translated": 412,
+      "fullyLocalized": 412,
+      "total": 412,
+      "missing": 0,
+      "identicalToEnglish": 0,
+      "percent": 100,
+      "localizedPercent": 100
+    }
+  },
+  "generatedAt": "2026-07-14T08:11:58.478Z"
+}
