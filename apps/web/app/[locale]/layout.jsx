@@ -42,21 +42,17 @@ export default async function LocaleLayout({ children, params }) {
   const messages = await getMessages();
 
   return (
-    <html lang={locale}>
-      <body>
-        <NextIntlClientProvider locale={locale} messages={messages}>
-          <AuthProvider>
-            <ErrorProvider>
-              <WishlistProvider>
-                <CartProvider>
-                  <Header />
-                  {children}
-                </CartProvider>
-              </WishlistProvider>
-            </ErrorProvider>
-          </AuthProvider>
-        </NextIntlClientProvider>
-      </body>
-    </html>
+    <NextIntlClientProvider locale={locale} messages={messages}>
+      <AuthProvider>
+        <ErrorProvider>
+          <WishlistProvider>
+            <CartProvider>
+              <Header />
+              {children}
+            </CartProvider>
+          </WishlistProvider>
+        </ErrorProvider>
+      </AuthProvider>
+    </NextIntlClientProvider>
   );
 }

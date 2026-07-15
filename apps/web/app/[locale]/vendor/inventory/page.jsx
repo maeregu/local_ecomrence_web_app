@@ -58,7 +58,7 @@ export default function VendorInventoryPage() {
                     type="number"
                     min="0"
                     aria-label={`Adjust stock for ${item.name}`}
-                    value={drafts[item.id] ?? item.stock}
+                    value={drafts[item.id] ?? item.stock ?? ''}
                     onChange={(e) => setDrafts((d) => ({ ...d, [item.id]: e.target.value }))}
                     className="focus-ring h-9 w-24 rounded border border-ink/10 px-2"
                   />

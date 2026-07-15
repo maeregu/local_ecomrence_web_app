@@ -18,6 +18,8 @@ export default function AuthPage() {
   const [message, setMessage] = useState('');
   const [messageType, setMessageType] = useState('info');
   const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [code, setCode] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [challenge, setChallenge] = useState(null);
   const [passwordCache, setPasswordCache] = useState('');
@@ -39,6 +41,7 @@ export default function AuthPage() {
     setMessage('');
     setMessageType('info');
     setChallenge(null);
+    setCode('');
   }
 
   function redirectByRole(nextUser) {
@@ -57,7 +60,7 @@ export default function AuthPage() {
 
     try {
       if (mode === 'verify') {
-        const result = await verify2FA({ challengeId: challenge.challengeId, code: form.code });
+        const result = await verify2FA({ challengeId: challenge.challengeId, code: code || form.code });
         setMessageType('success');
         setMessage('Verification complete.');
         showToast({ type: 'success', message: 'Signed in successfully.' });
@@ -66,10 +69,11 @@ export default function AuthPage() {
       }
 
       if (mode === 'login') {
-        const result = await login({ email: form.email, password: form.password });
+        const result = await login({ email: email || form.email, password: password || form.password });
         if (result.twoFactorRequired) {
           setChallenge(result);
-          setPasswordCache(form.password);
+          setPasswordCache(password || form.password);
+          setCode('');
           setMode('verify');
           setMessageType('info');
           setMessage(`Verification code sent to ${result.maskedPhone}. Development code: ${result.developmentCode}`);
@@ -141,7 +145,7 @@ export default function AuthPage() {
           <p className="rounded bg-mist p-3"><strong>Approved vendor demo:</strong> selam@mekellemarket.local / Password123!</p>
         </div>
       </section>
-      <form onSubmit={submit} className="rounded border border-ink/10 bg-white p-6 shadow-soft">
+      <form key={mode} onSubmit={submit} className="rounded border border-ink/10 bg-white p-6 shadow-soft">
         <div className="mb-5 grid grid-cols-2 rounded bg-mist p-1">
           <button type="button" onClick={() => changeMode('login')} className={`h-10 rounded font-bold ${mode === 'login' || mode === 'verify' ? 'bg-white shadow' : ''}`}>Login</button>
           <button type="button" onClick={() => changeMode('register')} className={`h-10 rounded font-bold ${mode === 'register' ? 'bg-white shadow' : ''}`}>Register</button>
@@ -159,16 +163,16 @@ export default function AuthPage() {
         )}
         {mode === 'verify' ? (
           <div className="mt-4 grid gap-3">
-            <Input name="code" label="Verification code" inputMode="numeric" pattern="[0-9]{6}" maxLength="6" placeholder="123456" />
+            <Input name="code" label="Verification code" inputMode="numeric" pattern="[0-9]{6}" maxLength={6} placeholder="123456" value={code} onChange={(event) => setCode(event.target.value)} />
           </div>
         ) : (
           <div className="grid gap-3">
-            {mode === 'register' && <Input name="name" label="Full name" />}
+            {mode === 'register' && <Input name="name" label="Full name" defaultValue="" />}
             <Input name="email" label="Email" type="email" value={email} onChange={(event) => setEmail(event.target.value)} />
-            {mode === 'register' && <Input name="phone" label="Phone" placeholder="+2519..." />}
-            {mode === 'register' && role === 'vendor' && <Input name="businessName" label="Business name" />}
-            {mode === 'register' && role === 'vendor' && <Input name="kebele" label="Kebele" />}
-            <Input name="password" label="Password" type="password" />
+            {mode === 'register' && <Input name="phone" label="Phone" placeholder="+2519..." defaultValue="" />}
+            {mode === 'register' && role === 'vendor' && <Input name="businessName" label="Business name" defaultValue="" />}
+            {mode === 'register' && role === 'vendor' && <Input name="kebele" label="Kebele" defaultValue="" />}
+            <Input name="password" label="Password" type="password" value={password} onChange={(event) => setPassword(event.target.value)} />
           </div>
         )}
         {message && (
@@ -203,15 +207,16 @@ export default function AuthPage() {
 }
 
 function Input({ label, value, defaultValue, ...props }) {
-  const normalized = value !== undefined
-    ? { value: value ?? '' }
-    : defaultValue !== undefined
-      ? { defaultValue: defaultValue ?? '' }
-      : {};
+  const controlled = value !== undefined;
   return (
     <label className="block text-sm font-bold">
       {label}
-      <input required className="focus-ring mt-1 h-11 w-full rounded border border-ink/10 px-3 font-normal" {...normalized} {...props} />
+      <input
+        required
+        className="focus-ring mt-1 h-11 w-full rounded border border-ink/10 px-3 font-normal"
+        {...props}
+        {...(controlled ? { value: value ?? '' } : { defaultValue: defaultValue ?? '' })}
+      />
     </label>
   );
 }

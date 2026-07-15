@@ -146,11 +146,14 @@ export default function AccountProfilePage() {
 }
 
 function Field({ label, value, ...props }) {
-  const controlled = value !== undefined ? { value: value ?? '' } : {};
   return (
     <label className="block text-sm font-bold">
       {label}
-      <input className="focus-ring mt-1 h-11 w-full rounded border border-ink/10 px-3 font-normal disabled:bg-mist" {...controlled} {...props} />
+      <input
+        className="focus-ring mt-1 h-11 w-full rounded border border-ink/10 px-3 font-normal disabled:bg-mist"
+        {...props}
+        {...(value !== undefined ? { value: value ?? '' } : {})}
+      />
     </label>
   );
 }

@@ -63,8 +63,8 @@ function Input({ label, value, ...props }) {
       {label}
       <input
         className="focus-ring mt-1 h-10 w-full rounded border border-ink/10 px-3 font-normal"
-        value={value ?? ''}
         {...props}
+        value={value ?? ''}
       />
     </label>
   );
