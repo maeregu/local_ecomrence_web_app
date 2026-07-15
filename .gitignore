@@ -15,3 +15,5 @@ backups
 scripts/.phase1-tokens.json
 scripts/*-tokens.json
 sbom.json
+
+local_ecomrence_web_app/
