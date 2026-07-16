@@ -8,7 +8,7 @@
     "apps/web"
   ],
   "scripts": {
-    "dev": "npm run dev --workspace apps/api & npm run dev --workspace apps/web",
+    "dev": "concurrently -n api,web -c blue,green \"npm run dev --workspace apps/api\" \"npm run dev --workspace apps/web\"",
     "build": "npm run build --workspace apps/api && npm run build --workspace apps/web",
     "lint": "npm run lint --workspace apps/web",
     "test": "npm run test:unit --workspace apps/api && npm run test:coverage --workspace apps/api && npm run test:coverage --workspace apps/web",
@@ -22,6 +22,7 @@
     "i18n:qa": "npm run i18n:qa --workspace @mekelle-market/web"
   },
   "devDependencies": {
+    "concurrently": "^9.2.1",
     "@typescript-eslint/eslint-plugin": "^7.2.0",
     "@typescript-eslint/parser": "^7.2.0",
     "eslint-plugin-import": "^2.32.0",
