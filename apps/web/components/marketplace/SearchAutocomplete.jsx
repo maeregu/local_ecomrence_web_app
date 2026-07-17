@@ -54,7 +54,7 @@ export function SearchAutocomplete() {
         <Search size={18} className="text-ink/55" aria-hidden="true" />
         <input
           name="q"
-          value={q}
+          value={q ?? ''}
           onChange={(e) => { setQ(e.target.value); setOpen(true); }}
           onFocus={() => setOpen(true)}
           placeholder="Search teff, chargers, clothes..."

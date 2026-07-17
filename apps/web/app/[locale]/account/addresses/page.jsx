@@ -121,7 +121,7 @@ function Input({ label, value, ...props }) {
   return (
     <label className="block text-sm font-bold">
       {label}
-      <input className="focus-ring mt-1 h-10 w-full rounded border border-ink/10 px-3 font-normal" value={value ?? ''} {...props} />
+      <input className="focus-ring mt-1 h-10 w-full rounded border border-ink/10 px-3 font-normal" {...props} value={value ?? ''} />
     </label>
   );
 }

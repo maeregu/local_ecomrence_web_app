@@ -8,7 +8,7 @@
     "apps/web"
   ],
   "scripts": {
-    "dev": "concurrently -n api,web -c blue,green \"npm run dev --workspace apps/api\" \"npm run dev --workspace apps/web\"",
+    "dev": "node scripts/dev-parallel.mjs",
     "build": "npm run build --workspace apps/api && npm run build --workspace apps/web",
     "lint": "npm run lint --workspace apps/web",
     "test": "npm run test:unit --workspace apps/api && npm run test:coverage --workspace apps/api && npm run test:coverage --workspace apps/web",
@@ -21,12 +21,20 @@
     "verify:phase11": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify-phase11-dod.ps1",
     "i18n:qa": "npm run i18n:qa --workspace @mekelle-market/web"
   },
+  "dependencies": {
+    "postcss": "8.5.19"
+  },
   "devDependencies": {
-    "concurrently": "^9.2.1",
-    "@typescript-eslint/eslint-plugin": "^7.2.0",
-    "@typescript-eslint/parser": "^7.2.0",
+    "@typescript-eslint/eslint-plugin": "^8.48.1",
+    "@typescript-eslint/parser": "^8.48.1",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "eslint-plugin-react": "^7.37.5"
+  },
+  "overrides": {
+    "multer": "^2.2.0",
+    "js-yaml": "^4.3.0",
+    "minimatch": "^9.0.5",
+    "postcss": "$postcss"
   }
 }
