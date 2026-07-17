@@ -1,4 +1,4 @@
-import { redirect } from 'next/navigation';
+import { redirect } from '../../../i18n/navigation.js';
 
 export default function OrdersRedirectPage() {
   redirect('/account/orders');

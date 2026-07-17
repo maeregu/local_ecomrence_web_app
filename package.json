@@ -8,7 +8,7 @@
     "apps/web"
   ],
   "scripts": {
-    "dev": "node scripts/dev-parallel.mjs",
+    "dev": "node scripts/dev.mjs",
     "build": "npm run build --workspace apps/api && npm run build --workspace apps/web",
     "lint": "npm run lint --workspace apps/web",
     "test": "npm run test:unit --workspace apps/api && npm run test:coverage --workspace apps/api && npm run test:coverage --workspace apps/web",
@@ -19,6 +19,7 @@
     "verify:production": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify-phase10-production.ps1",
     "verify:dod": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify-phase10-dod.ps1",
     "verify:phase11": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/verify-phase11-dod.ps1",
+    "verify:routes": "node scripts/verify-web-routes.mjs",
     "i18n:qa": "npm run i18n:qa --workspace @mekelle-market/web"
   },
   "dependencies": {

@@ -89,6 +89,40 @@ try {
     );
   }
 
+  const collections = [
+    ['featured', 'Featured picks', 'Hand-picked products from Mekelle vendors.', 'featured'],
+    ['new-arrivals', 'New arrivals', 'Recently added marketplace listings.', 'new_arrivals'],
+    ['top-rated', 'Top rated', 'Products with strong customer ratings.', 'top_rated'],
+    ['flash-deals', 'Flash deals', 'Limited-time offers from local sellers.', 'flash_deals']
+  ];
+
+  for (const [slug, name, description, collectionType] of collections) {
+    const collection = await client.query(
+      `INSERT INTO product_collections (slug, name, description, collection_type, is_active, sort_order)
+       VALUES ($1, $2, $3, $4, true, 0)
+       ON CONFLICT (slug) DO UPDATE SET name = EXCLUDED.name, description = EXCLUDED.description
+       RETURNING id`,
+      [slug, name, description, collectionType]
+    );
+    const productRows = await client.query(
+      slug === 'featured'
+        ? 'SELECT id FROM products WHERE is_featured = true ORDER BY created_at DESC LIMIT 8'
+        : slug === 'new-arrivals'
+          ? 'SELECT id FROM products ORDER BY created_at DESC LIMIT 8'
+          : slug === 'top-rated'
+            ? 'SELECT id FROM products ORDER BY price_etb DESC LIMIT 8'
+            : 'SELECT id FROM products WHERE stock > 0 ORDER BY price_etb ASC LIMIT 8'
+    );
+    for (const [index, row] of productRows.rows.entries()) {
+      await client.query(
+        `INSERT INTO product_collection_items (collection_id, product_id, sort_order)
+         VALUES ($1, $2, $3)
+         ON CONFLICT (collection_id, product_id) DO NOTHING`,
+        [collection.rows[0].id, row.id, index]
+      );
+    }
+  }
+
   await client.query('COMMIT');
   console.log('Seed data ready. Demo password for all seeded users: Password123!');
 } catch (error) {

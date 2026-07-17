@@ -1,7 +1,7 @@
+import { getBrowserApiUrl, getServerApiUrl, resolveApiBaseUrl } from './apiConfig.js';
 import { getToken } from './token.js';
 import { getClientLocale } from './locale.js';
 
-const BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000';
 const DEFAULT_TIMEOUT_MS = 30_000;
 
 export class ApiError extends Error {
@@ -21,15 +21,19 @@ export class NetworkError extends Error {
   }
 }
 
-function resolveBaseUrl() {
-  if (!BASE_URL) {
-    throw new Error('NEXT_PUBLIC_API_URL is not configured');
-  }
-  return BASE_URL.replace(/\/$/, '');
+function resolveBaseUrl({ server = false } = {}) {
+  return resolveApiBaseUrl({ server });
 }
 
-function buildUrl(path, query) {
-  const url = new URL(path.startsWith('http') ? path : `${resolveBaseUrl()}${path.startsWith('/') ? path : `/${path}`}`);
+function buildUrl(path, query, { server = false } = {}) {
+  const base = resolveBaseUrl({ server });
+  const normalizedPath = path.startsWith('/') ? path : `/${path}`;
+  const origin = base || (typeof window !== 'undefined'
+    ? window.location.origin
+    : (process.env.NEXT_PUBLIC_SITE_URL || 'http://127.0.0.1:3000'));
+  const url = path.startsWith('http')
+    ? new URL(path)
+    : new URL(normalizedPath, origin);
   if (query) {
     Object.entries(query).forEach(([key, value]) => {
       if (value === undefined || value === null || value === '') return;
@@ -105,7 +109,7 @@ export async function request(path, options = {}) {
         payload = JSON.stringify(body);
       }
 
-      const response = await fetch(buildUrl(path, query), {
+      const response = await fetch(buildUrl(path, query, { server: false }), {
         method,
         headers: nextHeaders,
         body: payload,
@@ -189,7 +193,7 @@ export function del(path, options = {}) {
 }
 
 export async function serverRequest(path, options = {}) {
-  const url = buildUrl(path, options.query);
+  const url = buildUrl(path, options.query, { server: true });
   const nextHeaders = { ...(options.headers || {}) };
   let payload = options.body;
 
@@ -227,4 +231,4 @@ export async function serverRequest(path, options = {}) {
   };
 }
 
-export { BASE_URL as API_URL };
+export { getBrowserApiUrl as API_URL, getServerApiUrl as SERVER_API_URL } from './apiConfig.js';

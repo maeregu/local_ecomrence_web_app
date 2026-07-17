@@ -1,4 +1,4 @@
-import 'dotenv/config';
+import './config/loadEnv.js';
 import express from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
@@ -105,14 +105,20 @@ const workerIntervalMs = Number(process.env.NOTIFICATION_WORKER_INTERVAL_MS) || 
 setInterval(() => {
   runNotificationWorkers()
     .then(() => markWorkerRun('notifications'))
-    .catch((error) => logger.error('notification-worker failed', { error: error.message }));
+    .catch((error) => logger.error('notification-worker failed', {
+      error: error?.message || String(error),
+      stack: error?.stack
+    }));
 }, workerIntervalMs);
 
 const paymentWorkerIntervalMs = Number(process.env.PAYMENT_WORKER_INTERVAL_MS) || 60_000;
 setInterval(() => {
   runPaymentWorkers()
     .then(() => markWorkerRun('payments'))
-    .catch((error) => logger.error('payment-worker failed', { error: error.message }));
+    .catch((error) => logger.error('payment-worker failed', {
+      error: error?.message || String(error),
+      stack: error?.stack
+    }));
 }, paymentWorkerIntervalMs);
 
 app.use((err, req, res, _next) => {
