@@ -16,17 +16,17 @@
     "test:coverage": "c8 --check-coverage --lines 90 --functions 85 --branches 75 --include=src/config/** --include=src/utils/** --include=src/middleware/metrics.js --include=src/middleware/rbac.js --include=src/services/payments/paymentStateMachine.js --include=src/services/payments/providers/index.js --include=src/services/payments/providers/stripe.js --include=src/services/payments/providers/paypal.js --include=src/services/payments/providers/bankTransfer.js --reporter=text --reporter=lcov node --test test/unit/**/*.test.mjs"
   },
   "dependencies": {
-    "bcryptjs": "^2.4.3",
+    "bcryptjs": "^3.0.3",
     "cors": "^2.8.5",
-    "dotenv": "^16.4.5",
-    "express": "^4.19.2",
-    "express-rate-limit": "^7.4.0",
-    "helmet": "^7.1.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.6.1",
+    "helmet": "^8.3.0",
     "jsonwebtoken": "^9.0.2",
     "multer": "^2.2.0",
-    "pg": "^8.12.0",
+    "pg": "^8.22.0",
     "slugify": "^1.6.6",
-    "zod": "^3.23.8"
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "c8": "^11.0.0"
